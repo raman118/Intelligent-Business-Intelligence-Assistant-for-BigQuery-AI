@@ -1,0 +1,233 @@
+doc_id,doc_type,doc_content
+doc_001,Quarterly Report,"**Quarterly Business Report: Q1 2025**
+
+    **Executive Summary:**
+    This quarter has been a period of steady growth and consolidation. We achieved a revenue of $1,186,139.00, 
+    representing a 2.0% increase over the previous quarter. Our profit margin stands at 39.0%.
+    Key initiatives included the launch of Project Alpha and significant inroads in the APAC region.
+
+    **Financial Highlights:**
+    - Total Revenue: $1,186,139.00
+    - Operating Expenses: $723,544.79
+    - Net Profit: $462,594.21
+    - Profit Margin: 39.0%
+    - Quarter-over-Quarter Growth: 2.0%
+
+    **Outlook:**
+    We are optimistic about the next quarter, forecasting a 5-10% growth in revenue. Key focus areas will be 
+    customer retention and expansion into the European market."
+doc_002,Meeting Notes,"**Project Phoenix - Weekly Sync**
+
+    **Date:** 2025-08-18
+    **Attendees:** Bob, Diana, Alice, Charlie
+    **Project Status:** On Track (87% complete)
+
+    **Discussion Points:**
+    - Reviewed the Q3 roadmap. Bob confirmed that the development team is on schedule for the beta release.
+    - Diana raised a concern about the marketing budget for the upcoming campaign.
+    - Charlie presented the latest user feedback, which was overwhelmingly positive.
+
+    **Action Items:**
+    1. Alice to finalize the marketing budget by next Friday, 2025-08-28.
+    2. Bob to provide a detailed technical spec for the new API gateway by EOD Wednesday.
+    3. Diana to schedule a follow-up meeting with the sales team."
+doc_003,Customer Feedback,"**From:** John Doe
+    **Subject:** Feedback on DataAnalyzer Pro
+
+    Hi Team,
+
+    I am writing to express my disappointment with DataAnalyzer Pro. The system frequently crashes, especially when importing large datasets. The user interface is not intuitive. I am considering switching to a competitor if these issues are not addressed promptly.
+
+    Best,
+    John Doe"
+doc_004,Project Update,"**Project Status Update: Apollo**
+
+    **Reporting Period:** Week ending 2025-08-18
+    **Overall Status:** At Risk
+
+    **Key Accomplishments this Week:**
+    - Deployed version 2.1 to the staging environment.
+    - Completed user acceptance testing with a 95% pass rate.
+    - Onboarded two new engineers to the team.
+
+    **Blockers & Challenges:**
+    - We are facing an unexpected integration issue with a third-party API.
+    - The design team is behind schedule on the mobile UI mockups.
+
+    **Budget:**
+    - Total Budget: $750,000
+    - Budget Spent to Date: $447,720.00"
+doc_005,Quarterly Report,"**Quarterly Business Report: Q2 2025**
+
+    **Executive Summary:**
+    This quarter has been a period of steady growth and consolidation. We achieved a revenue of $1,246,888.00, 
+    representing a -2.0% increase over the previous quarter. Our profit margin stands at 32.0%.
+    Key initiatives included the launch of Project Alpha and significant inroads in the APAC region.
+
+    **Financial Highlights:**
+    - Total Revenue: $1,246,888.00
+    - Operating Expenses: $847,883.84
+    - Net Profit: $399,004.16
+    - Profit Margin: 32.0%
+    - Quarter-over-Quarter Growth: -2.0%
+
+    **Outlook:**
+    We are optimistic about the next quarter, forecasting a 5-10% growth in revenue. Key focus areas will be 
+    customer retention and expansion into the European market."
+doc_006,Meeting Notes,"**Project Phoenix - Weekly Sync**
+
+    **Date:** 2025-08-18
+    **Attendees:** Diana, Bob, Charlie, Alice
+    **Project Status:** On Track (65% complete)
+
+    **Discussion Points:**
+    - Reviewed the Q3 roadmap. Bob confirmed that the development team is on schedule for the beta release.
+    - Diana raised a concern about the marketing budget for the upcoming campaign.
+    - Charlie presented the latest user feedback, which was overwhelmingly positive.
+
+    **Action Items:**
+    1. Alice to finalize the marketing budget by next Friday, 2025-08-28.
+    2. Bob to provide a detailed technical spec for the new API gateway by EOD Wednesday.
+    3. Diana to schedule a follow-up meeting with the sales team."
+doc_007,Customer Feedback,"**From:** Jane Smith
+    **Subject:** Feedback on DataAnalyzer Pro
+
+    Hi Team,
+
+    I have been using DataAnalyzer Pro for a few months now. While I appreciate the powerful analytics capabilities, I find the reporting module to be very rigid. It would be great if you could add more customization options for exporting reports.
+
+    Best,
+    Jane Smith"
+doc_008,Project Update,"**Project Status Update: QuantumLeap**
+
+    **Reporting Period:** Week ending 2025-08-18
+    **Overall Status:** On Track
+
+    **Key Accomplishments this Week:**
+    - Deployed version 2.1 to the staging environment.
+    - Completed user acceptance testing with a 95% pass rate.
+    - Onboarded two new engineers to the team.
+
+    **Blockers & Challenges:**
+    - We are facing an unexpected integration issue with a third-party API.
+    - The design team is behind schedule on the mobile UI mockups.
+
+    **Budget:**
+    - Total Budget: $750,000
+    - Budget Spent to Date: $475,560.00"
+doc_009,Quarterly Report,"**Quarterly Business Report: Q3 2025**
+
+    **Executive Summary:**
+    This quarter has been a period of steady growth and consolidation. We achieved a revenue of $1,843,060.00, 
+    representing a -3.0% increase over the previous quarter. Our profit margin stands at 17.0%.
+    Key initiatives included the launch of Project Alpha and significant inroads in the APAC region.
+
+    **Financial Highlights:**
+    - Total Revenue: $1,843,060.00
+    - Operating Expenses: $1,529,739.80
+    - Net Profit: $313,320.20
+    - Profit Margin: 17.0%
+    - Quarter-over-Quarter Growth: -3.0%
+
+    **Outlook:**
+    We are optimistic about the next quarter, forecasting a 5-10% growth in revenue. Key focus areas will be 
+    customer retention and expansion into the European market."
+doc_010,Meeting Notes,"**Project Odyssey - Weekly Sync**
+
+    **Date:** 2025-08-18
+    **Attendees:** Alice, Diana, Charlie, Bob
+    **Project Status:** On Track (46% complete)
+
+    **Discussion Points:**
+    - Reviewed the Q3 roadmap. Bob confirmed that the development team is on schedule for the beta release.
+    - Diana raised a concern about the marketing budget for the upcoming campaign.
+    - Charlie presented the latest user feedback, which was overwhelmingly positive.
+
+    **Action Items:**
+    1. Alice to finalize the marketing budget by next Friday, 2025-08-28.
+    2. Bob to provide a detailed technical spec for the new API gateway by EOD Wednesday.
+    3. Diana to schedule a follow-up meeting with the sales team."
+doc_011,Customer Feedback,"**From:** John Doe
+    **Subject:** Feedback on DataAnalyzer Pro
+
+    Hi Team,
+
+    I have been using DataAnalyzer Pro for a few months now. While I appreciate the powerful analytics capabilities, I find the reporting module to be very rigid. It would be great if you could add more customization options for exporting reports.
+
+    Best,
+    John Doe"
+doc_012,Project Update,"**Project Status Update: Stargate**
+
+    **Reporting Period:** Week ending 2025-08-18
+    **Overall Status:** At Risk
+
+    **Key Accomplishments this Week:**
+    - Deployed version 2.1 to the staging environment.
+    - Completed user acceptance testing with a 95% pass rate.
+    - Onboarded two new engineers to the team.
+
+    **Blockers & Challenges:**
+    - We are facing an unexpected integration issue with a third-party API.
+    - The design team is behind schedule on the mobile UI mockups.
+
+    **Budget:**
+    - Total Budget: $750,000
+    - Budget Spent to Date: $375,269.00"
+doc_013,Quarterly Report,"**Quarterly Business Report: Q4 2025**
+
+    **Executive Summary:**
+    This quarter has been a period of steady growth and consolidation. We achieved a revenue of $934,587.00, 
+    representing a -1.0% increase over the previous quarter. Our profit margin stands at 34.0%.
+    Key initiatives included the launch of Project Alpha and significant inroads in the APAC region.
+
+    **Financial Highlights:**
+    - Total Revenue: $934,587.00
+    - Operating Expenses: $616,827.42
+    - Net Profit: $317,759.58
+    - Profit Margin: 34.0%
+    - Quarter-over-Quarter Growth: -1.0%
+
+    **Outlook:**
+    We are optimistic about the next quarter, forecasting a 5-10% growth in revenue. Key focus areas will be 
+    customer retention and expansion into the European market."
+doc_014,Meeting Notes,"**Project Odyssey - Weekly Sync**
+
+    **Date:** 2025-08-18
+    **Attendees:** Alice, Charlie, Diana, Bob
+    **Project Status:** On Track (57% complete)
+
+    **Discussion Points:**
+    - Reviewed the Q3 roadmap. Bob confirmed that the development team is on schedule for the beta release.
+    - Diana raised a concern about the marketing budget for the upcoming campaign.
+    - Charlie presented the latest user feedback, which was overwhelmingly positive.
+
+    **Action Items:**
+    1. Alice to finalize the marketing budget by next Friday, 2025-08-28.
+    2. Bob to provide a detailed technical spec for the new API gateway by EOD Wednesday.
+    3. Diana to schedule a follow-up meeting with the sales team."
+doc_015,Customer Feedback,"**From:** Jane Smith
+    **Subject:** Feedback on DataAnalyzer Pro
+
+    Hi Team,
+
+    I just wanted to say that I absolutely love DataAnalyzer Pro! It has streamlined our workflow tremendously. The new dashboard feature is a game-changer. Keep up the great work!
+
+    Best,
+    Jane Smith"
+doc_016,Project Update,"**Project Status Update: QuantumLeap**
+
+    **Reporting Period:** Week ending 2025-08-18
+    **Overall Status:** On Track
+
+    **Key Accomplishments this Week:**
+    - Deployed version 2.1 to the staging environment.
+    - Completed user acceptance testing with a 95% pass rate.
+    - Onboarded two new engineers to the team.
+
+    **Blockers & Challenges:**
+    - We are facing an unexpected integration issue with a third-party API.
+    - The design team is behind schedule on the mobile UI mockups.
+
+    **Budget:**
+    - Total Budget: $750,000
+    - Budget Spent to Date: $457,291.00"
